@@ -16,4 +16,9 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->
