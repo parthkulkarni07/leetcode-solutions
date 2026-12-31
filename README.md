@@ -6,6 +6,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
@@ -31,4 +32,12 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
