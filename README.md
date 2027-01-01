@@ -17,6 +17,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0009-palindrome-number/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
