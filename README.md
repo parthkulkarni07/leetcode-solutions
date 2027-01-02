@@ -19,6 +19,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0009-palindrome-number/) | Easy |
+| [0412-fizz-buzz](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
@@ -33,6 +34,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -46,4 +48,8 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0412-fizz-buzz](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 <!---LeetCode Topics End-->
