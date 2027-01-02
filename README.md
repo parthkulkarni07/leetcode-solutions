@@ -36,6 +36,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,4 +53,8 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/0412-fizz-buzz/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
