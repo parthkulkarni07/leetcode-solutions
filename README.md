@@ -23,6 +23,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2235-add-two-integers](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
+| [2769-find-the-maximum-achievable-number](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
