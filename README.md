@@ -10,6 +10,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | [1480-running-sum-of-1d-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1773-count-items-matching-a-rule](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -23,6 +24,7 @@ Building strong problem-solving skills with clean code, clear approaches and com
 | [1822-sign-of-the-product-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2235-add-two-integers](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2413-smallest-even-multiple/) | Easy |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/parthkulkarni07/leetcode-solutions/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
